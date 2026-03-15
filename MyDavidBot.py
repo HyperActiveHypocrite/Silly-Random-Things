@@ -22,7 +22,7 @@ import os
 class MyClient(discord.Client):
 
   async def send_announcement(self, message):
-    channel = self.get_channel(1467684754898817145)
+    channel = self.get_channel(INSERTCHANNEL_HERE)
 
     if channel:
       await channel.send(message)
@@ -62,7 +62,7 @@ class MyClient(discord.Client):
 
     if message.content.startswith('$quote'):
 
-      channel = self.get_channel(1228514528367476736)
+      channel = self.get_channel(INSERTCHANNEL_HERE)
       messages = []
 
       async for msg in channel.history(limit=1000):
